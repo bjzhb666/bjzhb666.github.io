@@ -17,6 +17,7 @@ My research interests mainly lie in **Post Training of Multimodal Large Language
 To know more about me, please visit my [Google Scholar](https://scholar.google.com/citations?user=Gs22F0UAAAAJ&hl=en) and [GitHub](https://github.com/bjzhb666). Any discussion is welcome via [E-mail](mailto:zhaohongbo2022@ia.ac.cn).
 
 # 🔥 News
+- *2026.12*: &nbsp;[DESA](https://arxiv.org/abs/2612.39741) has been accepted to **ICLR 2027**! [[Project](https://bjzhb666.github.io/DESA/)] [[Code](https://github.com/bjzhb666/DESA)]
 - *2026.10*: &nbsp;🏆 Awarded the **National Scholarship** for doctoral students.
 - *2026.08*: &nbsp;🎉🎉 [VTCBench](https://arxiv.org/abs/2512.15649) is accepted by **EMNLP 2026 Main**!
 - *2026.01*: &nbsp;🎉🎉 [Practical Continual Forgetting](https://arxiv.org/abs/2501.09705) is accepted by **IEEE T-PAMI 2026**!
@@ -46,6 +47,24 @@ To know more about me, please visit my [Google Scholar](https://scholar.google.c
 
 
 ## Conference Papers
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/desa.png' alt="DESA: average accuracy with and without a retention floor" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](https://arxiv.org/abs/2612.39741)
+
+**Hongbo Zhao**<sup>∗</sup>, Fanhu Zeng<sup>∗</sup>, Mingkun Yang<sup>∗</sup>, Fei Zhu, Zhibo Yang<sup>†</sup>, Shuai Bai, Gaofeng Meng, Zhaoxiang Zhang<sup>†</sup>
+
+<sup>∗</sup> Equal contribution · <sup>†</sup> Corresponding authors
+
+*International Conference on Learning Representations (ICLR), 2027*
+
+DESA merges experts trained with verifiable rewards by reallocating their contributions in a shared spectral space, without additional training.
+
+[**Paper**](https://arxiv.org/abs/2612.39741) \| [**Project**](https://bjzhb666.github.io/DESA/) \| [**Code**](https://github.com/bjzhb666/DESA)
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img src='images/vtcbench.png' alt="VTCBench" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -137,6 +156,21 @@ Song Lai, Haohan Zhao, Rong Feng, Changyi Ma, Wenzhuo Liu, **Hongbo Zhao**, Xi L
 </div>
 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2025 Workshop</div><img src='images/mcitlib.png' alt="MCITLib" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[MCITLib: Multimodal Continual Instruction Tuning Library and Benchmark](https://arxiv.org/abs/2508.07307)
+
+Haiyang Guo, Fei Zhu, **Hongbo Zhao**, Fanhu Zeng, Wenzhuo Liu, Shijie Ma, Da-Han Wang, Xu-Yao Zhang
+
+*1st Workshop on Multimodal Continual Learning (MCL), International Conference on Computer Vision (ICCV), 2025*
+
+[**Paper**](https://arxiv.org/abs/2508.07307)
+
+</div>
+</div>
+
+
 ## Preprints
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/mllm_cl.png' alt="MLLM-CL" width="100%"></div></div>
@@ -149,24 +183,6 @@ Song Lai, Haohan Zhao, Rong Feng, Changyi Ma, Wenzhuo Liu, **Hongbo Zhao**, Xi L
 *arXiv preprint, 2025*
 
 [**Paper**](https://arxiv.org/abs/2506.05453) \| [**Code**](https://github.com/bjzhb666/MLLM-CL)
-
-</div>
-</div>
-
-
-
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/mcitlib.png' alt="MCITLib" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[MCITLib: Multimodal Continual Instruction Tuning Library and Benchmark](https://arxiv.org/abs/2508.07307)
-
-Haiyang Guo, Fei Zhu, **Hongbo Zhao**, Fanhu Zeng, Wenzhuo Liu, Shijie Ma, Da-Han Wang, Xu-Yao Zhang
-
-*arXiv preprint, 2025*
-
-[**Paper**](https://arxiv.org/abs/2508.07307)
 
 </div>
 </div>

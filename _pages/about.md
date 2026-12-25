@@ -48,14 +48,12 @@ To know more about me, please visit my [Google Scholar](https://scholar.google.c
 
 ## Conference Papers
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/desa.png' alt="DESA: average accuracy with and without a retention floor" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/desa.png' alt="Layered spectral lines from the DESA project page" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](https://arxiv.org/abs/2612.39741)
 
-**Hongbo Zhao**<sup>∗</sup>, Fanhu Zeng<sup>∗</sup>, Mingkun Yang<sup>∗</sup>, Fei Zhu, Zhibo Yang<sup>†</sup>, Shuai Bai, Gaofeng Meng, Zhaoxiang Zhang<sup>†</sup>
-
-<sup>∗</sup> Equal contribution · <sup>†</sup> Corresponding authors
+**Hongbo Zhao**, Fanhu Zeng, Mingkun Yang, Fei Zhu, Zhibo Yang, Shuai Bai, Gaofeng Meng, Zhaoxiang Zhang
 
 *International Conference on Learning Representations (ICLR), 2027*
 

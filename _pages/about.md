@@ -78,6 +78,20 @@ DESA merges experts trained with verifiable rewards by reallocating their contri
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img src='images/audio_reward_r1.png' alt="Audio-Reward-R1 overview" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Audio-Reward-R1: Reasoning Reward Model for Unified Audio Understanding and Generation](https://aclanthology.org/2026.emnlp-main.144/)
+
+Hao Gu, Xiaocheng Yang, Jinyang Wu, **Hongbo Zhao**, Yunzhe Hao, Songcheng Xu, Ye Bai, Zhao You, Shidong Shang
+
+*Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026 (Main)*
+
+[**Paper**](https://aclanthology.org/2026.emnlp-main.144/) \| [**Code**](https://github.com/ucas-hao/audio_reward_r1)
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2024</div><img src='images/gs_lora.png' alt="GS-LoRA" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
